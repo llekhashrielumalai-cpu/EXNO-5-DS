@@ -113,7 +113,6 @@ sns.heatmap(
 plt.title("Correlation Matrix Heatmap")
 plt.show()
 ```
-
 <img width="370" height="303" alt="image" src="https://github.com/user-attachments/assets/f2a3d4c3-899b-4548-9ae0-842f3567e8b7" />
 
 # Result:
